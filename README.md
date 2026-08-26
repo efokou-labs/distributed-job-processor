@@ -32,4 +32,4 @@ docker compose up --build
 
 Worker-failure recovery is documented in [docs/worker-failure.md](docs/worker-failure.md).
 
-This workload is deployed onto kind via [kubernetes-gitops](https://github.com/EtienneFokou-E18560/kubernetes-gitops).
+This workload is deployed onto kind via [kubernetes-gitops](https://github.com/efokou-labs/kubernetes-gitops).
