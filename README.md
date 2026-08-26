@@ -33,3 +33,10 @@ docker compose up --build
 Worker-failure recovery is documented in [docs/worker-failure.md](docs/worker-failure.md).
 
 This workload is deployed onto kind via [kubernetes-gitops](https://github.com/efokou-labs/kubernetes-gitops).
+
+## License
+
+The source code for this project is licensed under the MIT License. Personal content, including my resume, photographs, written content, branding, and other identifying materials, is not covered by this license and may not be reused without permission.
+
+See [LICENSE](LICENSE).
+
